@@ -1,3 +1,4 @@
+```
 $apps = @(
     "7zip.7zip"
     "Microsoft.AppInstaller"
@@ -20,3 +21,4 @@ foreach ($id in $apps) {
         Write-Warning "Install failed or was skipped for $id (exit code $LASTEXITCODE)."
     }
 }
+```
