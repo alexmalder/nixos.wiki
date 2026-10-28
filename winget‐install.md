@@ -1,7 +1,6 @@
 ```
 $apps = @(
     "7zip.7zip"
-    "Microsoft.AppInstaller"
     "MichaelTippach.ASIO4ALL"
     "Git.Git"
     "Microsoft.VisualStudioCode"
